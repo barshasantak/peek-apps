@@ -1,0 +1,28 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Expand page and main content width on desktop screens */
+@media only screen and (min-width: 768px) {
+  .inner {
+    width: 90%;
+    max-width: 1200px;
+  }
+
+  /* Sets the main content width to fill the entire container */
+  /* except for a fixed 250-pixel space for a sidebar */
+  #main-content {
+    width: calc(100% - 250px);
+  }
+
+/* Target the main content tables so you don't accidentally style layout tables */
+#main-content table tbody tr:nth-child(even) {
+  background-color: #f4f7f9;
+  }
+
+/* Optional: subtle hover highlight for readability */
+#main-content table tbody tr:hover {
+  background-color: #e8eef3;
+  }
+}
